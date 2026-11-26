@@ -1,6 +1,6 @@
 using System;
 
-namespace JornalDaRadical.models;
+namespace JornalDaRadical.Models;
 
 public class Comentario
 {

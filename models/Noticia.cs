@@ -1,6 +1,7 @@
 using System;
+using System.Collections.Generic;
 
-namespace JornalDaRadical.models;
+namespace JornalDaRadical.Models;
 
 public class Noticia
 {
