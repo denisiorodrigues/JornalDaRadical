@@ -2,7 +2,7 @@ using JornalDaRadical.Models;
 
 namespace JornalDaRadical.Programs;
 
-public static class Program_2_4
+public static class Program_WriteLn
 {
     public static void Executar()
     {

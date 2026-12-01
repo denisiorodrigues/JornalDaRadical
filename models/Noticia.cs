@@ -1,5 +1,4 @@
-using System;
-using System.Collections.Generic;
+using Newtonsoft.Json;
 
 namespace JornalDaRadical.Models;
 
@@ -17,4 +16,9 @@ public class Noticia
     public int Gostei { get; set; }
     public int NaoGostei { get; set; }
     public double TempoMedioLeitura { get; set; }
+
+    public string ToJson()
+    {
+        return JsonConvert.SerializeObject(this, Formatting.Indented);
+    }
 }
