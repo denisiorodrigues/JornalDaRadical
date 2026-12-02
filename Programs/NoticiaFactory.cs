@@ -1,0 +1,44 @@
+using JornalDaRadical.Models;
+
+namespace JornalDaRadical.Programs;
+
+public static class NoticiaFactory
+{
+    public static Noticia CriarNoticia()
+    {
+        var noticia = new Noticia
+        {
+            Titulo = "Brasil bate Equador",
+            Texto = "No Maracanã, Brasil vence o Equador por 2X0 ...",
+            DataPublicacao = DateTime.Parse("2023-08-10T15:32:00Z"),
+            Tags = new List<string> { "esporte", "brasil" },
+            Jornalistas = new List<Jornalista>
+            {
+                new Jornalista { Nome = "Maria" }
+            },
+            Comentarios = new List<Comentario>
+            {
+                new Comentario
+                {
+                    Texto = "Grande Jogo !",
+                    Curtidas = 0,
+                    Usuario = "Carlos",
+                    Data = DateTime.Parse("2023-08-10T18:42:00Z")
+                }
+            },
+            Anexos = new List<Anexo>
+            {
+                new Anexo
+                {
+                    NomeArquivo = "foto-jogo.jpg",
+                    Url = "https://meusite.com.br/fotos/foto-jogo.jpg",
+                    Tamanho = 204800,
+                    Tipo = "imagem/jpg",
+                    Cliques = 0
+                }
+            },
+        };
+
+        return noticia;
+    }
+}
